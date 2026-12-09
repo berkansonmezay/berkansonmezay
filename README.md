@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Berkan</h1>
 
 
-<h2 align="center"> Automation Software Test Engineer from Turkey</h2>
+<h2 align="center">  </h2>
 
 
  
